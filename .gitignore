@@ -1,0 +1,12 @@
+# Large and user-specific data are managed outside the code repository.
+/data/input/*
+!/data/input/cross_product_hp_sem_summary.csv
+/data/derived/*
+/data/intermediate/*
+/results/*
+/figures/*
+/cache/*
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
